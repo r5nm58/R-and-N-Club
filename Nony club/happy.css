@@ -1,0 +1,158 @@
+body{background-image: radial-gradient(circle,rgba(41, 10, 10, 0.851),rgba(0, 0, 0, 0.845) 60%);
+color: silver;
+}
+.logo{
+    font-family: "Rampart One", sans-serif;}
+
+
+.hi{width: 250px;
+height: 70px;
+margin: auto;
+background-color:#8c1007 ;
+margin-bottom: 10px;
+border-radius: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+ font-family: "Mogra", system-ui;
+}
+
+.vid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.vid img {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.vid video {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* آخر فيديو لحاله ياخذ صف كامل */
+.vid video:last-child {
+  grid-column: 1 / -1;
+}
+
+.nana{width: 350px;
+position: fixed;
+bottom: 80px;
+right: 70px;
+ transform: rotate(190deg);
+}
+.sisi{width: 100px;
+position: fixed;
+bottom: 150px;
+right: 190px;}
+
+.sisi1{width: 100px;
+position: fixed;
+bottom: 270px;
+right: 190px;}
+
+.sisi2{width: 100px;
+position: fixed;
+bottom: 390px;
+right: 190px;}
+
+.sisi3{width: 100px;
+position: fixed;
+bottom: 510px;
+right: 190px;}
+
+
+.sisi11{width: 200px;
+position: absolute;
+bottom: 310px;
+right: 1200px;}
+
+.sisi12{width: 200px;
+position: absolute;
+top: 820px;
+right: 1200px;}
+
+.sisi23{width: 200px;
+position: absolute;
+top: 1500px;
+right: 1200px;}
+
+.sisi34{width: 300px;
+position: absolute;
+top: 2500px;
+right: 1200px;}
+
+@media (max-width:500px){
+.vid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.vid img {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.vid video {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+.vid video:last-child {
+  grid-column: 1 / -1;
+}
+
+.nana{width: 350px;
+position: fixed;
+bottom: 80px;
+right: 70px;
+ transform: rotate(190deg);
+ display: none;
+}
+.sisi{display: none;}
+
+.sisi1{display: none;}
+
+.sisi2{width: 50px;
+position: absolute;
+bottom: 640px;
+left: 50px;}
+
+.sisi3{width: 50px;
+position: absolute;
+bottom: 640px;
+right: 40px;}
+
+
+.sisi11{display: none;}
+
+.sisi12{display: none;}
+
+.sisi23{display: none;}
+
+.sisi34{display: none;}
+
+
+
+
+
+}

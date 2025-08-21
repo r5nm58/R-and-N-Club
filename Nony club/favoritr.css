@@ -1,0 +1,123 @@
+body{    background-image: radial-gradient(circle,rgba(41, 10, 10, 0.851),rgba(0, 0, 0, 0.845) 60%);
+}
+
+.logo{font-family: "Rampart One", sans-serif;
+color: silver;}
+.hi{width: 250px;
+height: 100px;
+display: flex;
+justify-content: center;
+background-color:  #8c1007;
+margin: auto;
+align-items: center;
+border-radius: 30px;
+margin-bottom: 10px;
+color: silver;
+ font-family: "Mogra", system-ui;
+ font-size: 20px;}
+
+
+
+.photo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* كل صف فيه صورتين */
+  gap: 20px; /* مسافة بين الصور */
+  justify-items: center; /* يحط الصور بالنص لو أصغر من العمود */
+  margin: 20px auto;
+  max-width: 500px; /* اختياري: يحدد أقصى عرض */
+}
+
+.photo img {
+  width: 200px;   /* حجم الصورة */
+  height: auto;   /* يحافظ على التناسب */
+  border-radius: 10px; /* اختياري */
+  
+}
+.nnn{
+    width: 150px;
+    position: absolute;
+top: 378px;
+right: 580px;
+}
+.rrr{width: 150px;
+    position: absolute;
+top: 690px;
+right: 850px;}
+
+.fff{width: 400px;
+    position: absolute;
+top: 1000px;
+right: 250px;}
+
+.ppp{width: 250px;
+    position: absolute;
+top: 278px;
+right: 980px;}
+
+.ss11{width: 100px;
+    position: absolute;
+top: 138px;
+right: 980px;}
+
+.ss12{width: 300px;
+    position: absolute;
+top: 338px;
+right: 100px;}
+
+.ss13{width: 300px;
+    position: absolute;
+top: 638px;
+left: 100px;}
+
+.new{position: absolute;
+right: 20px;
+top: 1300px;
+}
+
+@media (max-width:500px){
+.nnn{
+    width: 150px;
+    position: absolute;
+top: 448px;
+right: 50px;
+}
+.rrr{width: 150px;
+    position: absolute;
+top: 750px;
+right: 300px;}
+
+.fff{width: 200px;
+    position: absolute;
+top: 1070px;
+right: 20px;}
+
+.ppp{width: 50px;
+    position: absolute;
+top: 50px;
+right: 70px;}
+
+.ss11{width: 50px;
+    position: absolute;
+top: 45px;
+right: 370px;}
+
+.ss12{display: none;}
+
+.ss13{display: none;}
+}
+
+.riri{width: 150px;
+height: 50px;
+display: flex;
+justify-content: center;
+margin: auto;
+background-color:#8c1007 ;
+border-radius: 30px;
+align-items: center;
+
+
+
+}
+a{text-decoration: none;
+color: silver;
+}

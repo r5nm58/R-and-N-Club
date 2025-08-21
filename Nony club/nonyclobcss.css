@@ -1,0 +1,157 @@
+*{
+    padding: 0;
+    margin: 0;}
+body{
+    background-image: radial-gradient(circle,rgba(41, 10, 10, 0.851),rgba(0, 0, 0, 0.845) 60%);
+    height: 100%;
+    width: 100%;}
+.logo{ 
+    margin: 30px;
+    font-size: 35px;
+    color: whitesmoke;
+    font-family: "Rampart One", sans-serif;}
+.hi{
+    background: rgba(245, 245, 245, 0.626);
+    height: 450px;
+    width: 950px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    border-radius: 30px; 
+    align-items: center;}
+h1{
+    color: #8c1007;
+   font-family: "Rampart One", sans-serif;
+   font-size: 70px;}
+.lis{
+    background: rgba(245, 245, 245, 0.626);
+    height: 450px;
+    width: 950px;
+    margin: auto;
+    justify-content: center;
+    border-radius: 30px;
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    padding: 0;
+    color: black;
+    font-family: "Mogra", system-ui;
+    color: (245, 245, 245, 0.871);}
+ .it1{
+    grid-column:span 2;
+    text-align: center;
+    text-decoration: none;
+    background-color: #8c1007;
+    width: 600px;
+    margin: auto;
+    height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    color: rgba(245, 245, 245, 0.871);
+    font-size: 25px;}
+.it{
+    text-decoration: none;
+    text-align: center;
+    text-align: center;
+    text-decoration: none;
+    background:  #8c1007;
+    width: 450px;
+    margin: auto;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    row-gap: 5px;
+    color: rgba(245, 245, 245, 0.871);
+    font-size: 25px;}
+.star{
+    width: 300px;
+    height: 300px;
+    background: #8c1007;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 
+    68% 57%, 79% 91%, 50% 70%, 
+    21% 91%, 32% 57%, 2% 35%, 
+    39% 35%);
+    position: absolute;
+    top: 280px;}
+.s444{
+    width: 30px;
+    height: 30px;
+    background-image:url(photptt/testt/Silver.jpg);
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 
+    68% 57%, 79% 91%, 50% 70%, 
+    21% 91%, 32% 57%, 2% 35%, 
+    39% 35%);
+    position: absolute;
+    top: 30px;
+    left:125px ;}
+.s2{
+    top: 20px;
+    width: 450px;
+    height:300px ;
+    left: 1060px;
+    position: absolute;
+    transform-origin: center center ;
+    animation: dis2 25s linear infinite;}
+.s3{
+    width: 230px;
+    height: auto;
+    position: absolute;
+    top: 520px;
+    left: 180px;
+    transform: rotate(-4deg);}
+.s1{
+    width: 240px;
+    height: auto;
+    position: absolute;
+    top: 600px;
+    left: 1150px;
+    transform: rotate(6deg);} 
+    @keyframes dis2 {
+        0%{transform: rotatex(10deg) rotatey(0deg); }
+        25%{transform: rotatex(20deg) rotatey(90deg); }
+        50%{transform: rotatex(10deg) rotatey(180deg); }
+        75%{transform: rotatex(20deg) rotatey(270deg); }
+        100%{transform: rotatex(10deg) rotatey(360deg);}}
+@media (max-width:500px){
+.logo{font-size:20px;}
+.hi{height: 300px;
+    width: 380px;}
+h1{font-size: 30px}
+.lis{height: 300px;
+    width: 380px;}
+.it1{width:270px ;
+height: 60px;
+font-size: 15px;
+margin-top: 9px;}
+.it{width: 170px;
+height: 60px;
+font-size: 15px;}
+.star{width: 125px;
+height: 125px;
+position: absolute;
+left: 20px;
+top: 300px;}
+.s2{top: 10px;
+    width: 180px;
+    height: 170px;
+    left: 300px;}
+.s3{width: 115px;
+    height: auto;
+    position: absolute;
+    top: 400px;
+    left: 20px;
+    transform: rotate(-35deg);}
+    .s1{width: 110px;
+    height: auto;
+    position: absolute;
+    top: 570px;
+    left: 390px;
+    transform: rotate(15deg);}
+}
+    
+
